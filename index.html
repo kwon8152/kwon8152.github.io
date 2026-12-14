@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>앱 소개 · 쇼 스튜디오</title>
+<meta name="description" content="별일중계 운영자가 쓰는 Windows 영상 제작·게시 도구 쇼 스튜디오의 앱 소개입니다.">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="./"><img src="./icon.svg" width="36" height="36" alt="">쇼 스튜디오</a>
+<nav aria-label="기본 메뉴"><a href="./" aria-current="page">앱 소개</a><a href="./privacy.html">개인정보처리방침</a><a href="./terms.html">이용약관</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div><div class="kicker">별일중계 제작 도구</div>
+<h1>한 편의 영상을<br>본편과 쇼츠로<span>.</span></h1>
+<p>쇼 스튜디오는 별일중계 운영자가 쓰는 Windows 앱입니다. 장면마다 한국어 대사와 자막을 맞추고, 완성본을 확인한 뒤 YouTube에 올립니다.</p>
+<a class="cta" href="#workflow">제작 과정 보기</a>
+</div>
+<figure aria-label="본편과 쇼츠의 편집 예시. 골판지 배를 가로와 세로 화면에서 비교합니다.">
+<div class="preview">
+<svg viewBox="0 0 540 355" role="img" aria-label="파도 위에 떠 있는 골판지 경주용 배">
+<defs><pattern id="lines" width="30" height="15" patternUnits="userSpaceOnUse"><path d="M0 1Q7 9 15 1Q22 9 30 1" fill="none" stroke="#a3e4f3" stroke-width="2"/></pattern>
+<g id="scene"><rect width="540" height="320" fill="#88d6ee"/>
+<circle cx="371" cy="99" r="63" fill="#ffdf69"/>
+<path fill="#fff9e9" d="M34 89q0-22 29-22q14-47 59-13q32-12 41 15q24 0 24 20z"/>
+<path fill="#125379" d="M0 197Q180 163 353 188T540 170V320H0Z"/>
+<path fill="url(#lines)" d="M0 197Q180 163 353 188T540 170V320H0Z"/>
+<g transform="rotate(-7 223 154)" stroke="#172139" stroke-linejoin="round" stroke-width="5"><path d="M229 164V45"/><path fill="#ff633c" d="M229 46L312 68L229 91Z"/>
+<path fill="#c98646" d="M81 129L206 160L359 137L394 121L286 104Z"/><path fill="#935127" d="M125 127L195 143L347 128L287 118Z"/>
+<path fill="#ffda96" d="M81 129L199 152L394 121L328 212L149 207Z"/><path fill="#e7994e" d="M81 129L199 152L211 210L149 207Z"/><path d="M257 142L258 213" stroke="#eab975" stroke-width="22"/>
+<path d="M285 169L311 164" stroke-linecap="round"/></g>
+<path d="M0 216Q50 183 96 210T196 207T296 212T407 202T540 199V320H0Z" fill="#1676a2"/>
+<path d="M57 218q43 19 89-7m97 15q45-22 79-4m19-14q39-24 80-10" fill="none" stroke="#efffff" stroke-linecap="round" stroke-width="7"/></g>
+<clipPath id="wide"><rect width="496" height="279" rx="18"/></clipPath><clipPath id="tall"><rect x="361" y="54" width="171" height="294" rx="23"/></clipPath></defs>
+<g clip-path="url(#wide)"><use href="#scene"/><path d="M21 31h39M21 31v25" fill="none" stroke="#fff" stroke-width="4"/><rect x="26" y="243" width="300" height="6" rx="3" fill="#0e3858"/><rect x="26" y="243" width="152" height="6" rx="3" fill="#ff7546"/><circle cx="178" cy="246" r="8" fill="white"/></g>
+<g clip-path="url(#tall)"><use href="#scene" transform="translate(281 54) scale(.72 1)"/><rect x="386" y="307" width="119" height="6" rx="3" fill="white"/></g><rect x="361" y="54" width="171" height="294" rx="23" stroke="#172139" stroke-width="10" fill="none"/>
+</svg></div><figcaption>골판지 보트 경주 · 화면 비율 비교 예시</figcaption>
+</figure></section>
+<section id="workflow"><div class="kicker">제작 과정</div><h2>골판지 배가 물에 뜰까요?</h2>
+<div class="steps"><article><h3>소재 선택</h3><p>운영자가 원본 영상과 사용 조건을 확인합니다. 선택한 장면을 바탕으로 Gemini가 두 진행자의 대사와 목소리를 만듭니다.</p></article>
+<article><h3>장면 검토</h3><p>가로 본편과 세로 쇼츠를 재생하며 자막과 장면을 비교합니다. 수정할 대사는 재생 시점과 함께 PC에 기록합니다.</p></article>
+<article><h3>게시 승인</h3><p>채널과 공개 시각, 제목, 설명을 확인합니다. 직접 게시를 승인한 영상만 PC에서 YouTube로 전송합니다.</p></article></div></section>
+<section class="connect"><h2>Google 계정은 어디에 쓰나요?</h2>
+<p>쇼 스튜디오는 YouTube API 서비스를 사용합니다. 운영자가 앱에서 Google 계정을 연결하면 채널을 확인하고 승인한 영상을 업로드합니다. 게시 후에는 처리 상태와 조회수, 좋아요 수, 댓글 수를 확인합니다.</p>
+<p>Google 동의 화면에는 기존 프로젝트의 앱 이름인 <b>openclaw</b>가 표시될 수 있습니다. 이 사이트는 쇼 스튜디오를 소개하는 공개 안내 페이지입니다. 계정 연결과 영상 제작은 운영자 PC에서만 진행합니다.</p>
+<p><a href="./privacy.html">개인정보처리방침</a> · <a href="./terms.html">이용약관</a> · <a href="https://www.youtube.com/t/terms">YouTube 서비스 약관</a></p></section>
+</main>
+<footer><div class="wrap bar"><strong>별일중계 · 쇼 스튜디오</strong><nav aria-label="문서와 문의"><a href="./privacy.html">개인정보처리방침</a><a href="./terms.html">이용약관</a><a href="https://github.com/kwon8152/kwon8152.github.io/issues">문의하기</a></nav></div></footer>
+</body></html>
